@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Aditya Raj — Data Analyst and Data Scientist">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1026"/>
+      <stop offset="0.55" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F97316" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.14">
+    <circle cx="1050" cy="55" r="90"/>
+    <circle cx="1140" cy="150" r="55"/>
+    <circle cx="95" cy="245" r="70"/>
+    <circle cx="180" cy="60" r="34"/>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.16" stroke-width="1">
+    <path d="M0 250 L150 190 L300 225 L450 150 L600 185 L750 110 L900 145 L1050 80 L1200 115" fill="none"/>
+    <path d="M0 275 L150 225 L300 252 L450 190 L600 218 L750 155 L900 185 L1050 128 L1200 158" fill="none"/>
+  </g>
+  <g fill="#F97316">
+    <circle cx="450" cy="150" r="5"/><circle cx="750" cy="110" r="5"/><circle cx="1050" cy="80" r="5"/>
+  </g>
+  <path d="M0 300 L0 262 Q 300 215 600 252 T 1200 240 L1200 300 Z" fill="url(#wave)"/>
+  <text x="600" y="128" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#ffffff" letter-spacing="1">Aditya Raj</text>
+  <text x="600" y="182" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#E0F2FE" letter-spacing="4">DATA ANALYST &amp; DATA SCIENTIST</text>
+  <text x="600" y="222" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#BFDBFE">Python · SQL · Power BI · Tableau · Machine Learning</text>
+</svg>

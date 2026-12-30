@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:1D4ED8,100:38BDF8&height=220&section=header&text=Aditya%20Raj&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%26%20Data%20Scientist&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="Aditya Raj — Data Analyst & Data Scientist"/>
+<img src="banner.svg" width="100%" alt="Aditya Raj — Data Analyst & Data Scientist"/>
 
 <a href="https://adityasriwastava.me/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Turning+raw+data+into+decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Tableau;16+Projects+%E2%80%A2+Dashboards+%E2%80%A2+Machine+Learning;Open+to+Work+%E2%80%A2+Immediate+Joining" alt="Typing introduction"/>
@@ -124,8 +124,8 @@ I turn messy, raw data into clean dashboards, sharp insights and decisions peopl
 
 <div align="center">
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=aditya88103&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=aditya88103&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=aditya88103&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aditya88103&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026&title_color=38BDF8&text_color=E2E8F0" height="165" alt="Top languages"/>
 
 <br/>
 
